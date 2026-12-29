@@ -10,7 +10,7 @@ This initial port implements the workflows below. It does not claim full parity 
 | Conversations | Project/session lists, live events, incremental transcripts, start/send/questions/queued messages, attachments, stop/close/reopen/delete | No bulk actions or global transcript search |
 | Conversation details | Session information, rename, compact and clear with confirmation, guarded send recovery after uncertain failure | Not every Swift details-panel field is present |
 | Markdown | Headings, lists, quotes, links, code copy, tables with horizontal scroll and Markdown copy | No rich-text editing |
-| Pull requests | Lists, filters, checks, reviews, description, commits, errands, merge, run preview, revision-pinned file pages and expandable diffs | No native review-thread editor, PR editor, diff line-number navigation or view of Briareus code-review records |
+| Pull requests | Lists, filters, checks, reviews, description, commits, errands (a review or its feedback under way is shown and opened), merge, run preview, revision-pinned file pages and expandable diffs | No native review-thread editor, PR editor, diff line-number navigation or view of Briareus code-review records |
 | Issues | Native list/detail, start session on an issue and confirm closing an issue | No issue editor, timeline pagination or sub-issue management |
 | Project board | Native horizontally scrolling status columns and cards | Read-only; no drag/drop or status writes |
 | Repository files | Directory navigation, revision-pinned content, selectable source, binary/truncation notices | No editing, symbol index or code search |
